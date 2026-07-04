@@ -1,0 +1,31 @@
+# ── SECRETS & STATE (never commit) ─────────────────────────────
+# Terraform state contains resource IDs, account IDs, and sometimes secrets.
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+
+# ── RAW CLOUDTRAIL LOGS (contain real account ID + access key IDs) ──
+# Only a sanitized sample belongs in the repo.
+logs/
+*.json.gz
+sample_log.json
+sample_log.json.gz
+
+# ── AWS / CREDENTIALS ──────────────────────────────────────────
+.aws/
+*.pem
+*credentials*
+*.env
+
+# ── PYTHON ─────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ── OS NOISE ───────────────────────────────────────────────────
+.DS_Store
